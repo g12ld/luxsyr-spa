@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16060e">
+<title>Luxsyr Spa — Official Price List &amp; Ritual Menu · Johor Bahru</title>
+<meta name="description" content="Luxsyr Spa official price list, Johor Bahru. Facials, lash lift, nails, waxing, henna and body rituals. All prices in Malaysian Ringgit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- shared svg ornament -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="lotus" viewBox="0 0 400 400">
+      <g fill="none" stroke="currentColor" stroke-width="1.1">
+        <circle cx="200" cy="200" r="168"/>
+        <circle cx="200" cy="200" r="154" stroke-opacity=".5"/>
+        <path d="M200 46 C236 96 240 156 200 214 C160 156 164 96 200 46Z"/>
+        <path d="M200 46 C236 96 240 156 200 214 C160 156 164 96 200 46Z" transform="rotate(30 200 200)"/>
+        <path d="M200 46 C236 96 240 156 200 214 C160 156 164 96 200 46Z" transform="rotate(60 200 200)"/>
+        <path d="M200 46 C236 96 240 156 200 214 C160 156 164 96 200 46Z" transform="rotate(90 200 200)"/>
+        <path d="M200 46 C236 96 240 156 200 214 C160 156 164 96 200 46Z" transform="rotate(120 200 200)"/>
+        <path d="M200 46 C236 96 240 156 200 214 C160 156 164 96 200 46Z" transform="rotate(150 200 200)"/>
+        <path d="M200 46 C236 96 240 156 200 214 C160 156 164 96 200 46Z" transform="rotate(180 200 200)"/>
+        <path d="M200 46 C236 96 240 156 200 214 C160 156 164 96 200 46Z" transform="rotate(210 200 200)"/>
+        <path d="M200 46 C236 96 240 156 200 214 C160 156 164 96 200 46Z" transform="rotate(240 200 200)"/>
+        <path d="M200 46 C236 96 240 156 200 214 C160 156 164 96 200 46Z" transform="rotate(270 200 200)"/>
+        <path d="M200 46 C236 96 240 156 200 214 C160 156 164 96 200 46Z" transform="rotate(300 200 200)"/>
+        <path d="M200 46 C236 96 240 156 200 214 C160 156 164 96 200 46Z" transform="rotate(330 200 200)"/>
+        <circle cx="200" cy="200" r="52"/>
+        <circle cx="200" cy="200" r="34" stroke-opacity=".6"/>
+        <path d="M200 148 C222 176 222 214 200 242 C178 214 178 176 200 148Z" transform="rotate(45 200 200)"/>
+        <path d="M200 148 C222 176 222 214 200 242 C178 214 178 176 200 148Z" transform="rotate(135 200 200)"/>
+        <path d="M200 148 C222 176 222 214 200 242 C178 214 178 176 200 148Z" transform="rotate(225 200 200)"/>
+        <path d="M200 148 C222 176 222 214 200 242 C178 214 178 176 200 148Z" transform="rotate(315 200 200)"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ================= MENU COVER ================= -->
+<header class="menu-cover" id="top">
+  <div class="cover-glow cover-glow-a" aria-hidden="true"></div>
+  <div class="cover-glow cover-glow-b" aria-hidden="true"></div>
+  <svg class="cover-ornament" aria-hidden="true"><use href="#lotus"/></svg>
+
+  <div class="cover-bar">
+    <a class="brand" href="#top" aria-label="Luxsyr Spa — back to cover">
+      <span class="brand-seal" aria-hidden="true">L</span>
+      <span class="brand-text"><strong>LUXSYR</strong><small>SPA · JOHOR BAHRU</small></span>
+    </a>
+    <span class="cover-bar-note">Official price list · Est. MMXXVI</span>
+  </div>
+
+  <div class="cover-main">
+    <div class="cover-copy">
+      <p class="cover-kicker">Luxsyr Spa · Johor Bahru</p>
+      <h1>Official <em>Price List</em></h1>
+      <p class="cover-sub">Facial · Lash · Nails · Waxing · Henna · Wellness</p>
+      <p class="cover-meta">Daily 10am – 10pm · By appointment<br>No. 66-01, Jalan Aliff 5, Taman Damansara Aliff, JB</p>
+      <a class="cover-link" href="#menu-sheet">View the ritual menu <span aria-hidden="true">↓</span></a>
+    </div>
+
+    <div class="stage-wrap">
+      <div class="stage" id="stage">
+        <canvas id="gl" aria-label="Interactive 3D still life: a burgundy glass elixir bottle with a gold cap and a procedural lotus bloom on a marble plinth"></canvas>
+        <div class="stage-shade" aria-hidden="true"></div>
+        <div class="stage-top"><span class="live-dot" aria-hidden="true"></span> Live 3D <span class="stage-hint"><span class="sep">·</span> drag to orbit</span></div>
+        <div class="stage-caption">
+          <span class="cap-no">N° 01</span>
+          <strong>The Signature Elixir</strong>
+          <small>Procedural bloom · GPU-instanced petals · image-based light</small>
+        </div>
+        <div class="stage-controls">
+          <button type="button" id="btnRotate" class="stage-btn is-on" aria-pressed="true">Auto-rotate</button>
+          <button type="button" id="btnReset" class="stage-btn">Reset view</button>
+        </div>
+        <div class="stage-loading" id="stageLoading"><span></span>Preparing the ritual…</div>
+        <div class="stage-fallback" id="stageFallback" hidden>
+          <svg aria-hidden="true"><use href="#lotus"/></svg>
+          <p>The 3D cover needs WebGL. The full price list is below.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cover-foot">
+    <span>Nine collections</span>
+    <span>Over thirty rituals</span>
+    <span>All prices in Malaysian Ringgit</span>
+  </div>
+</header>
+
+<!-- ================= MENU SHEET ================= -->
+<div class="sheet-wrap">
+  <main class="menu-sheet" id="menu-sheet">
+    <header class="sheet-head">
+      <p class="eyebrow eyebrow-dark"><span></span> Luxsyr Spa · Official Menu</p>
+      <h2>The Ritual <em>Menu</em></h2>
+      <p>Nine collections, one quiet intention. All prices in Malaysian Ringgit (RM) <br class="br-wide">Daily 10am – 10pm · By appointment · Johor Bahru</p>
+    </header>
+
+    <nav class="menu-index" id="menuIndex" aria-label="Menu collections"></nav>
+
+    <div class="menu-columns" id="menuList"></div>
+
+    <section class="sheet-contact" aria-label="Booking and location">
+      <div class="sc-block">
+        <span class="sc-label">WhatsApp / Booking</span>
+        <a class="sc-value sc-phone" href="https://wa.me/60167212341" target="_blank" rel="noopener">+6 016-721 2341</a>
+        <p class="sc-soft">Message us to reserve your preferred ritual and time.</p>
+      </div>
+      <div class="sc-block">
+        <span class="sc-label">Visit</span>
+        <p class="sc-value">No. 66-01, Jalan Aliff 5,<br>Taman Damansara Aliff, Johor Bahru</p>
+      </div>
+      <div class="sc-block">
+        <span class="sc-label">Opening hours</span>
+        <p class="sc-value">Daily · 10am – 10pm</p>
+        <p class="sc-soft">By appointment only.</p>
+      </div>
+    </section>
+
+    <div class="sheet-fine">
+      <p>Please tell our team about any skin sensitivities, allergies, pregnancy or medical conditions before your treatment. Advanced booking is recommended to secure your preferred therapist and time.</p>
+      <p>All prices are quoted in Malaysian Ringgit (RM). Nail design, gems and henna pricing may vary with intricacy; your artist will confirm the exact quote before starting.</p>
+    </div>
+  </main>
+</div>
+
+<footer class="page-foot">Luxsyr Spa · Official price list · Johor Bahru · © 2026</footer>
+
+<script src="three.min.js"></script>
+<script src="menu.js"></script>
+<script src="scene.js"></script>
+</body>
+</html>
